@@ -5,7 +5,7 @@ cask "finder-converter" do
   url "https://github.com/luiz-claudio-rj/finder-converter/archive/refs/tags/v#{version}.tar.gz"
   name "Converter"
   desc "Convert video, audio and images from the Finder's right-click menu"
-  homepage "https://luiz-claudio-rj.github.io/finder-converter/"
+  homepage "https://converter.oluiz.dev/"
 
   livecheck do
     url :url

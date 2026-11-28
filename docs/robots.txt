@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luiz-claudio-rj.github.io/finder-converter/sitemap.xml
+Sitemap: https://converter.oluiz.dev/sitemap.xml

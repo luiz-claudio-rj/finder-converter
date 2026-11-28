@@ -4,7 +4,7 @@
 ObjC.import('Cocoa');
 ObjC.import('CoreImage');
 
-const SITE = 'https://luiz-claudio-rj.github.io/finder-converter/';
+const SITE = 'https://converter.oluiz.dev/';
 const SPONSORS = 'https://github.com/sponsors/luiz-claudio-rj';
 // "copia e cola" do Pix: o mesmo código da página do projeto
 const PIX = '00020126580014br.gov.bcb.pix0136a25659b7-1c09-4fa6-905a-9b8ecd2c68b1'

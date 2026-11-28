@@ -394,7 +394,7 @@ ObjC.registerSubclass({
         $('1').writeToFileAtomicallyEncodingError(pasta + '/mostrar-apoie', true, 4, null);
         ws.openURL(appURL);
       } else {
-        ws.openURL($.NSURL.URLWithString('https://luiz-claudio-rj.github.io/finder-converter/#apoie'));
+        ws.openURL($.NSURL.URLWithString('https://converter.oluiz.dev/#apoie'));
       }
     } },
     'tick:': { types: ['void', ['id']], implementation: function (t) { tick(t); } },

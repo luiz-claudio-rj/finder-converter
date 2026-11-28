@@ -3,7 +3,7 @@
 Converta vídeo, áudio e imagem com o botão direito no Finder: **Ações Rápidas → Converter…**, ou solte os arquivos na janela do app.
 Grátis, de código aberto e sem enviar nada para a internet.
 
-**Página do projeto:** https://luiz-claudio-rj.github.io/finder-converter/
+**Página do projeto:** https://converter.oluiz.dev/
 
 ![Menu do Finder com a opção Converter e a janela de progresso mostrando Pronto](docs/og.png)
 
@@ -97,7 +97,7 @@ SEM_JANELA=1 FORMATO="MP4 (H.264)" VELOCIDADE="Rápida" ./converter.sh video.mov
 
 O Converter é grátis e vai continuar assim. Se ele te ajudou, você pode agradecer com qualquer valor:
 
-- **Pix**: chave aleatória `a25659b7-1c09-4fa6-905a-9b8ecd2c68b1` (Luiz Claudio), ou pelo QR Code na [página do projeto](https://luiz-claudio-rj.github.io/finder-converter/#apoie);
+- **Pix**: chave aleatória `a25659b7-1c09-4fa6-905a-9b8ecd2c68b1` (Luiz Claudio), ou pelo QR Code na [página do projeto](https://converter.oluiz.dev/#apoie);
 - **No app**: botão "Apoiar o projeto", com QR Code do Pix e Sponsors;
 - **GitHub Sponsors**: [github.com/sponsors/luiz-claudio-rj](https://github.com/sponsors/luiz-claudio-rj), com apoio único ou mensal.
 
