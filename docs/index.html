@@ -335,7 +335,27 @@ h2 { font: 700 clamp(1.9rem, 3.4vw, 2.6rem)/1.1 var(--display); letter-spacing: 
 .faq code, .porque code { font: .92em ui-monospace, Menlo, monospace; background: #E8ECF4; padding: 1px 5px; border-radius: 4px; }
 
 .apoie { background: var(--surface); border-top: 1px solid var(--line); }
-.apoie-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.apoie-bloco { max-width: 640px; }
+.apoie-bloco .btn { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+dialog.apoio { border: 0; border-radius: 18px; padding: 32px; width: min(540px, calc(100vw - 32px)); background: var(--surface); color: var(--ink); box-shadow: 0 30px 80px rgba(15, 20, 45, .35); }
+dialog.apoio::backdrop { background: rgba(15, 20, 45, .55); }
+dialog.apoio h3 { font: 700 1.4rem/1.25 var(--display); margin: 0 0 6px; padding-right: 32px; }
+dialog.apoio p { color: var(--ink-soft); margin: 0 0 20px; }
+.apoio-fechar { position: absolute; top: 14px; right: 14px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--page); color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.apoio-fechar:hover { background: var(--line); }
+.apoio-opcoes { display: grid; gap: 12px; }
+.apoio-opcao { display: flex; align-items: center; gap: 16px; width: 100%; text-align: left; padding: 16px 18px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); font: inherit; text-decoration: none; cursor: pointer; transition: border-color .15s, transform .15s; }
+.apoio-opcao:hover { border-color: var(--ink); transform: translateY(-1px); }
+.apoio-opcao strong { display: block; font: 700 1.1rem/1.3 var(--display); }
+.apoio-opcao small { display: block; color: var(--ink-soft); font-size: .92rem; line-height: 1.4; }
+.apoio-marca { flex: none; width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; }
+.apoio-marca svg { width: 26px; height: 26px; }
+.pix-marca { background: #D9F4F1; color: #0E8F84; }
+.gh-marca { background: #FDE4EF; color: #D6347E; }
+.apoio-voltar { border: 0; background: none; color: var(--ink-soft); font: inherit; font-weight: 600; padding: 0; margin: 0 0 14px; cursor: pointer; }
+.apoio-voltar:hover { color: var(--ink); }
+dialog.apoio .pix { border: 0; padding: 0; background: none; }
+@media (prefers-reduced-motion: reduce) { .apoio-opcao { transition: none; } }
 .apoie h3 { font: 700 1.25rem/1.25 var(--display); margin: 0 0 6px; }
 .apoie p { color: var(--ink-soft); margin: 0 0 16px; }
 .apoie .intro { margin-bottom: 32px; }
@@ -362,7 +382,6 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .formatos { grid-template-columns: 1fr; }
   .formatos > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
   .porque { grid-template-columns: 1fr; }
-  .apoie-grid { grid-template-columns: 1fr; gap: 36px; }
   .nav-links a:not(.gh) { display: none; }
 }
 @media (max-width: 520px) {
@@ -587,19 +606,31 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 </section>
 
 <section class="apoie" id="apoie" aria-labelledby="t-apoie">
-  <div class="wrap apoie-grid">
-    <div>
-      <h2 id="t-apoie">Apoie o Converter</h2>
-      <p class="intro">O Converter é grátis e vai continuar assim, sem anúncio e sem versão paga. Se ele te poupou tempo, dá para agradecer com o valor que quiser. No app, o botão Apoiar o projeto mostra este mesmo Pix.</p>
-      <div class="sponsor">
-        <h3>GitHub Sponsors</h3>
-        <p>Apoio único ou mensal, de qualquer país, pelo GitHub.</p>
-        <a class="btn btn-sponsor" href="https://github.com/sponsors/luiz-claudio-rj">
-          <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="m8 14.25.345.666a.75.75 0 0 1-.69 0l-.008-.004-.018-.01a7.152 7.152 0 0 1-.31-.17 22.055 22.055 0 0 1-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.066 22.066 0 0 1-3.744 2.584l-.018.01-.006.003h-.002ZM4.25 2.5c-1.336 0-2.75 1.164-2.75 3 0 2.15 1.58 4.144 3.365 5.682A20.58 20.58 0 0 0 8 13.393a20.58 20.58 0 0 0 3.135-2.211C12.92 9.644 14.5 7.65 14.5 5.5c0-1.836-1.414-3-2.75-3-1.373 0-2.609.986-3.029 2.456a.749.749 0 0 1-1.442 0C6.859 3.486 5.623 2.5 4.25 2.5Z"/></svg>
-          Apoiar no GitHub
-        </a>
-      </div>
+  <div class="wrap apoie-bloco">
+    <h2 id="t-apoie">Apoie o Converter</h2>
+    <p class="intro">O Converter é grátis e vai continuar assim, sem anúncio e sem versão paga. Se ele te poupou tempo, dá para agradecer com o valor que quiser, por Pix ou pelo GitHub.</p>
+    <button class="btn btn-sponsor" type="button" id="apoiar-abrir" aria-haspopup="dialog"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="m8 14.25.345.666a.75.75 0 0 1-.69 0l-.008-.004-.018-.01a7.152 7.152 0 0 1-.31-.17 22.055 22.055 0 0 1-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.066 22.066 0 0 1-3.744 2.584l-.018.01-.006.003h-.002Z"/></svg>Apoiar o projeto</button>
+  </div>
+</section>
+
+<dialog class="apoio" id="apoio" aria-labelledby="apoio-titulo">
+  <button class="apoio-fechar" type="button" data-fechar aria-label="Fechar">×</button>
+  <div data-passo="escolha">
+    <h3 id="apoio-titulo">Como você prefere apoiar?</h3>
+    <p>Qualquer valor ajuda a manter o Converter grátis.</p>
+    <div class="apoio-opcoes">
+      <button class="apoio-opcao" type="button" data-ir="pix" id="apoio-pix-opcao" hidden>
+        <span class="apoio-marca pix-marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.1 16.600a2.900 2.900 0 0 1-2.060-.850l-2.980-2.980a.570.570 0 0 0-.780 0l-2.990 2.990a2.900 2.900 0 0 1-2.060.850h-.590l3.770 3.770a3.020 3.020 0 0 0 4.270 0l3.780-3.780zM6.230 7.400c.780 0 1.510.300 2.060.850l2.990 2.990c.210.210.560.210.780 0l2.980-2.980a2.900 2.900 0 0 1 2.060-.850h.360l-3.780-3.780a3.020 3.020 0 0 0-4.270 0L5.640 7.400z"/><path d="m20.370 9.860-2.280-2.280a.430.430 0 0 1-.160.030h-1.040c-.540 0-1.060.220-1.440.600l-2.980 2.980a1.430 1.430 0 0 1-2.020 0L7.460 8.200a2.040 2.040 0 0 0-1.440-.600H4.740a.440.440 0 0 1-.150-.030L2.300 9.860a3.020 3.020 0 0 0 0 4.270l2.290 2.290a.430.430 0 0 1 .150-.030h1.280c.540 0 1.060-.220 1.440-.600l2.990-2.990a1.470 1.470 0 0 1 2.020 0l2.980 2.980c.380.380.900.600 1.440.600h1.040c.060 0 .110.010.160.030l2.280-2.280a3.020 3.020 0 0 0 0-4.270"/></svg></span>
+        <span><strong>Pix</strong><small>Na hora, pelo app do seu banco. Você escolhe o valor.</small></span>
+      </button>
+      <a class="apoio-opcao" href="https://github.com/sponsors/luiz-claudio-rj" target="_blank" rel="noopener">
+        <span class="apoio-marca gh-marca" aria-hidden="true"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="m8 14.25.345.666a.75.75 0 0 1-.69 0l-.008-.004-.018-.01a7.152 7.152 0 0 1-.31-.17 22.055 22.055 0 0 1-3.434-2.414C2.045 10.731 0 8.35 0 5.5 0 2.836 2.086 1 4.25 1 5.797 1 7.153 1.802 8 3.02 8.847 1.802 10.203 1 11.75 1 13.914 1 16 2.836 16 5.5c0 2.85-2.045 5.231-3.885 6.818a22.066 22.066 0 0 1-3.744 2.584l-.018.01-.006.003h-.002Z"/></svg></span>
+        <span><strong>GitHub Sponsors</strong><small>Apoio único ou mensal, de qualquer país. Abre o GitHub.</small></span>
+      </a>
     </div>
+  </div>
+  <div data-passo="pix" hidden>
+    <button class="apoio-voltar" type="button" data-ir="escolha">‹ Voltar</button>
     <div class="pix" id="pix" hidden>
       <h3>Pix</h3>
       <p>Aponte a câmera do celular ou use o código copia e cola no app do seu banco.</p>
@@ -615,7 +646,7 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       </div>
     </div>
   </div>
-</section>
+</dialog>
 </main>
 
 <footer>
@@ -626,6 +657,20 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" integrity="sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1" crossorigin="anonymous"></script>
+<script>
+/* Apoio: um botão abre a escolha entre Pix e GitHub Sponsors. */
+(() => {
+  const dlg = document.getElementById('apoio'), abrir = document.getElementById('apoiar-abrir');
+  if (!dlg || !abrir || !dlg.showModal) return;
+  const passo = nome => dlg.querySelectorAll('[data-passo]').forEach(p => { p.hidden = p.dataset.passo !== nome; });
+  abrir.addEventListener('click', () => { passo('escolha'); dlg.showModal(); });
+  dlg.addEventListener('click', e => {
+    const ir = e.target.closest('[data-ir]');
+    if (ir) { passo(ir.dataset.ir); return; }
+    if (e.target === dlg || e.target.closest('[data-fechar]')) dlg.close();      // clique fora da caixa também fecha
+  });
+})();
+</script>
 <script>
 /* Pix: gera o "copia e cola" (BR Code estático do Banco Central) e o QR Code.
    Sem valor fixo: quem apoia escolhe quanto quer mandar. */
@@ -679,6 +724,8 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   });
   caixa.dataset.payload = copiaECola;   // usado nos testes
   caixa.hidden = false;
+  const opcao = document.getElementById('apoio-pix-opcao');   // a opção Pix só aparece se o código pôde ser montado
+  if (opcao) opcao.hidden = false;
 })();
 </script>
 <script>
