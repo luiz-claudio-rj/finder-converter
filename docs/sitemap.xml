@@ -2,8 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://converter.oluiz.dev/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://converter.oluiz.dev/converter-mov-para-mp4-no-mac/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://converter.oluiz.dev/comprimir-video-para-whatsapp-no-mac/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://converter.oluiz.dev/converter-heic-para-jpg-no-mac/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://converter.oluiz.dev/extrair-audio-de-video-no-mac/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://converter.oluiz.dev/converter-webp-para-jpg-no-mac/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>
